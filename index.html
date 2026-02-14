@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>pet</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<style>
+  :root {
+    --primary-bg-color: rgb(41, 180, 41);
+    --btn-primary: #00BD56;
+    --btn-hover: #61ba8b;
+  }
+  .img-fluid {
+    position:relative;
+  }
+  .head {
+    position: absolute;
+    top: 40%;
+    left: 10%;
+    right: 10%;
+    color: white;
+    font-size: 59px;
+    font-weight: bold;
+  }
+  .love {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    right: 10%;
+    color: white;
+    font-size: 59px;
+    font-weight: bold;
+    margin-left: 398px;
+  }
+  .btn {
+    position: absolute;
+    top: 70%;
+    left: 10%;
+    padding: 10px 20px;
+    font-size: 20px;
+    background-color: var(--btn-primary);
+    border: none;
+    border-radius: 5px;
+    background-color: var(--btn-primary);
+    font-weight: bold;
+    margin-left: 395px;
+    color: white;
+  }
+  .icon-box {
+    border-radius: 50px;
+    width: 96px;
+    height: 59px;
+    background-color: var(--primary-bg-color);
+  }
+  .dog-img {
+    max-width: 100%;
+    height: auto;
+  }
+  .cart{
+    border:1px solid gray;
+    padding:27px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-top:20px;
+    width: 320px;
+  }
+  .icon2 , .icon1 , .icon{
+    font-size: 30px;
+    position: absolute;
+    border-radius: 50px;
+    margin-top: -241px;
+    margin-left: 95px;
+    padding: 20px;
+    width: 76px;
+    height: 73px;
+    color: var(--btn-primary);
+    background: #f0f0f0;
+  }
+  .arrow , .arrow1{
+        font-size: 20px;
+    margin-left: 99px;
+  margin-top: -8px;
+    color: white;
+    background-color: var(--btn-primary);
+    width: 62px;
+    height: 57px;
+    position: absolute;
+    border-radius: 50px;
+    padding: 19px;
+  }
+  .arrow2{
+     font-size: 20px;
+    margin-left: 693px;
+    margin-top: 209px;
+    color: white;
+    background-color: var(--btn-primary);
+    width: 62px;
+    height: 57px;
+    position: absolute;
+    border-radius: 50px;
+    padding: 19px;
+  }
+  .consult{
+    background: linear-gradient(to right, #2f4bba, #65d367);
+    margin-left: -13px;
+  }
+  .btn1{
+    background-color: white;
+    color: var(--btn-primary);
+  }
+  .msg{
+    height: 132px;
+  }
+.btn1{
+  height: 40px;
+  border: none;
+  background-color: var(--btn-primary);
+  color: white;
+}
+.footer{
+background-color: #1A1A1A;
+color: white;
+width: 100%;
+height: 600px;
+}
+.links a{
+  color: white;
+}
+.foot{
+  border-radius: 10px;
+  height: 67px;
+}
+.insta i{
+    background-color: gray;
+    color: var(--btn-primary);
+    width: 46px;
+    height: 44px;
+    border-radius: 50px;
+    padding: 9px;
+}
+.last{
+  color: var(--btn-primary);
+}
+.sent{
+  margin-top: 126px;
+}
+</style>
+<body>
+  <!-- navbar -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary  p-3  ">
+    <div class="container">
+      <img src="./pet.png" alt="" class="img-fluid " width="40">
+      <a class="navbar-brand pe-200 fw-bold fs-8" href="#">Pet Dog</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav fw-bold ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">ABOUT</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">VETERINARIAN</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">SERVICES</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">GALLERY</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">PRICING</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">BLOG</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">CONTACT</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- ......................... -->
+  <div>
+    <img src="./hero.png" class="img-fluid w-100 " alt="pet image">
+    <h2 class="head">Highest Quality Care For Pets You'll</h2>
+    <h2 class="love">Love</h2>
+    <button class="btn">Learn more-></button>
+  </div>
+  <!-- .......................... -->
+   <div class="container dogs mt-5 mb-5">
+<div class="row justify-content-center">
+<div class="col-md-4 cart">
+  <h2 class="fw-bold fs-5">Dog Walking</h2>
+ <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right.</p>
+ <div class="d-flex">
+ <div>
+<i class="fa-solid fa-dog icon"></i>
+ </div>
+ <i class="fa-solid fa-chevron-right arrow"></i>
+ </div>
+ </div>
+<!-- ........ -->
+<div class="col-md-4 cart ms-4">
+  <h2 class="fw-bold fs-5">Pet Daycare</h2>
+ <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right.</p>
+ <div class="d-flex">
+ <div>
+<i class="fa-solid fa-dog icon1"></i> </div>
+<i class="fa-solid fa-chevron-right arrow1"></i>
+ </div>
+</div>
+<!-- ............... -->
+<div class="col-md-4 cart ms-4">
+  <h2 class="fw-bold fs-5">Pet Grooming</h2>
+ <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right.</p>
+ <div class="d-flex">
+ <div>
+<i class="fa-solid fa-brush icon2"></i> </div>
+ </div>
+
+</div>
+ <i class="fa-solid fa-chevron-right arrow2"></i>
+<!-- .................... -->
+
+</div>
+  </div>
+  <!-- .......................... -->
+  <div class="container">
+    <div class="row align-items-center">
+
+      <div class="col-lg-6 text-center">
+        <img src="./dog.webp" class="img-fluid dog-img" alt="">
+      </div>
+
+      <div class="col-lg-6 p-5">
+        <h2 class="mb-4">Why Choose Us?</h2>
+        <div class="row">
+          <div class="col-md-6">
+            <div class="d-flex">
+              <div class="icon-box me-3 p-3">
+                🩺
+              </div>
+              <div>
+                <h2 class="fs-4">Care Advices</h2>
+                <p class="text-muted">Far far away, behind the word mountains, far from the countries.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="d-flex">
+              <div class="icon-box me-3 p-3">
+                🐶
+              </div>
+              <div>
+                <h2 class="fs-6 fw-bold ">Customer Supports</h2>
+                <p class="text-muted">Far far away, behind the word mountains, far from the countries.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="d-flex">
+              <div class="icon-box me-3 p-3">
+                📞
+              </div>
+              <div>
+                <h2 class="fs-5">Emergency Servicess</h2>
+                <p class="text-muted">Far far away, behind the word mountains, far from the countries.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="d-flex">
+              <div class="icon-box me-3 p-3">
+                🚑
+              </div>
+              <div>
+                <h2 class="fs-5">Veterinary Help</h2>
+                <p class="text-muted">Far far away, behind the word mountains, far from the countries.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- ........................................... -->
+<!-- ...............pet gallery.................. -->
+<div class="container">
+  <h2 class="text-center fw-bold">Pets Gallery</h2>
+<div class="row">
+  <div class="col-md-4 mt-4">
+    <img src="./cat.png" class="img-fluid rounded" alt="Gallery Image 1">
+  </div>
+  <div class="col-md-4 mt-4">
+    <img src="./gallery-2.webp" class="img-fluid rounded" alt="Gallery Image 2">
+  </div>
+  <div class="col-md-4 mt-4">
+    <img src="./catt.png" class="img-fluid rounded" alt="Gallery Image 3">
+  </div>
+  <div class="col-md-4 mt-4">
+    <img src="./brown-cat.png" class="img-fluid rounded" alt="Gallery Image 4">
+  </div>
+  <div class="col-md-4 mt-4">
+    <img src="./dog.png" class="img-fluid rounded" alt="Gallery Image 5">
+  </div>
+  <div class="col-md-4 mt-4">
+    <img src="./dogg.png" class="img-fluid rounded" alt="Gallery Image 6">
+  </div>
+</div>
+</div>
+<!-- ......................... -->
+ <!-- ........consultation.... -->
+<div class="container mt-5 p-3">
+<div class="row">
+<div class="col-lg-6">
+  <img src="./nurse.png " alt="" class="img-fluid h-100">
+</div>
+<div class="col-lg-6 consult p-5">
+<h2 class="mt-4">Free Consultation</h2>
+<form>
+<select class="form-select mt-4" aria-label="Default select example">
+  <option selected>Select Servicess</option>
+  <option value="1">One</option>
+  <option value="2">Two</option>
+  <option value="3">Three</option>
+</select>
+<div class="row mt-3">
+  <div class="col">
+    <input type="text" class="form-control " placeholder="Your Name" aria-label="First name">
+  </div>
+  <div class="col">
+    <input type="number" class="form-control" placeholder="Phone number" aria-label="Last name">
+  </div>
+</div>
+<div class="row mt-3">
+  <div class="col">
+    <input type="date" class="form-control" placeholder="" aria-label="First name">
+  </div>
+  <div class="col">
+    <input type="time" class="form-control" placeholder="" aria-label="Last name">
+  </div>
+</div>
+  <textarea class="form-control mt-3 msg" placeholder="Your Message"></textarea>
+  <button class="mt-3 w-100 btn1 fw-bold">SEND MESSAGE</button>
+
+</form>
+
+</div>
+</div>
+</div>
+  <!-- .................... -->
+   <!-- ...........Footer.............. -->
+<footer class="mt-5 footer">
+<div class="row mt-3 pt-5">
+  <div class="col-md-3">
+     <h2 class="ms-4 fs-4">Petsitting</h2>
+ <p class="ms-4">A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+ <a href="https://www.instagram.com/yourusername" target="_blank" class="ms-4 p-3 insta text-decoration-none gap-3">
+  <i class="fa-brands fa-twitter fs-4 "></i>
+   <i class="fa-brands fa-facebook-f fs-4"></i>
+  <i class="fa-brands fa-instagram fs-4"></i>
+</a>
+  </div>
+  <div class="col-md-3">
+ <h2 class="fs-4"> Latest News</h2>
+ <div class="d-flex mb-3">
+ <img src="./dog.png" alt="" class="img-fluid me-3 foot" width="70">
+<p>Even the all-powerful Pointing has no control about.</p>
+</div>
+ <div class="d-flex mb-3">
+ <img src="./dogg.png" alt="" class="img-fluid me-3 foot" width="70">
+<p>Even the all-powerful Pointing has no control about.</p>
+</div>
+</div>
+<div class="col-md-3">
+<h2 class="fs-4">Quick Links</h2>
+<ul class="list-unstyled links ">
+  <li class="mt-3"><a href="#">Home</a></li>
+  <li class="mt-3"><a href="#">About Us</a></li>
+  <li class="mt-3"><a href="#">Services</a></li>
+  <li class="mt-3"><a href="#">Gallery</a></li>
+  <li class="mt-3"><a href="#">Contact Us</a></li>
+</ul>
+</div>
+<div class="col-md-3">
+  <h2 class="fs-4">Have a Questions?</h2>
+  <p>203 Fake St. Mountain View, San Francisco, California, USA</p>
+  <p>+2 392 3929 210</p>
+	<p>	info@yourdomain.com</p>
+</div>
+</div>
+<p class="text-center sent">Copyright ©2026 All rights reserved | This template is made with
+<i class="fa-solid fa-heart"></i> by 
+<a href="#" class="last">Colorlib.com</a></p>
+
+
+</footer>
+    <!-- ................................ -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
